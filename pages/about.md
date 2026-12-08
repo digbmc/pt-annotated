@@ -81,6 +81,7 @@ We would like to thank the following individuals, groups, and institutions for t
 - Sharona Katan
 - The librarians and staff at the <a href="https://www.oscars.org/library" target="_blank">Margaret Herrick Library</a> (Academy Library)
 - The organizers and participants of <a href="https://iliads.org/" target="_blank">ILiADS</a> 2025
+- Haven Beckman, Marisa Davenport, Emma Dermansky, Lauren Johnson, Angela Laboy, Josie Marquis, Olivia Morrison, Semantha Ngo, Mia Rey, S.T., Winona Wardwell, and Karyn Wochnick, participants in 2026's <a href="https://www.brynmawr.edu/stories/360deg-energy-afterlives">Energy Afterlives<a> 360° cluster
 
 ### Contact Us
 
